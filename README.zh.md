@@ -93,6 +93,8 @@ DSH 的工作区行「…」菜单**没有插件扩展点**（rename/delete 是 
 
 ## 安装 / 卸载
 
+需要 DSH 0.2.0 及以上（`engines.dsh: >=0.2.0-0`）。
+
 profile 里把它加进 `dsh.profile.bundles` 与依赖，并在 `profiles/desktop/node_modules` 建指向本包的链接即可。卸载时删掉这两处（`package.json`、`bundles` 里的 `dsh-plugin-folder-trust`）并删除链接，刷新页面后插件不再加载。
 
 改了宿主半侧（`index.js`、`lib/*.mjs`）后需要重启 DSH（或重新加载该插件）才生效；只改 `client.js` 时刷新页面即可。

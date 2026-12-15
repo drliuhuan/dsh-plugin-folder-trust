@@ -17,6 +17,8 @@ See [README.zh.md](README.zh.md) for the full design notes (Chinese).
 
 ## Requirements
 
+DeepSeek Harness 0.2.0 or later (`engines.dsh: >=0.2.0-0`).
+
 Windows 10/11. The permission helpers run under PowerShell 7 when it is installed and fall back to
 Windows PowerShell 5.1 otherwise; `FOLDER_TRUST_POWERSHELL` pins one explicitly. No plugin is
 required: 5.1 ships with Windows, and it is spawned with a 5.1-only `PSModulePath` so a PowerShell 7
